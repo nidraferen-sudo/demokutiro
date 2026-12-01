@@ -1,0 +1,42 @@
+# Kutiro (কুটিরো) Supabase Configuration
+project_id = "kutiro"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+enable_signup = true
+
+[functions.ai-router]
+verify_jwt = false
+
+[functions.place-shop-order]
+verify_jwt = true
+
+[functions.review-manual-payment]
+verify_jwt = true
+
+[functions.record-cod-collection]
+verify_jwt = true
+
+[functions.guest-track]
+verify_jwt = false

@@ -1,0 +1,6 @@
+{
+  "name": "Kutiro (কুটিরো)",
+  "description": "Bangla-first AI social-commerce platform for Bangladeshi Facebook and home-based sellers (কুটির শিল্প) with per-shop checkout, manual payment ledgers, reseller attribution, and scoped AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
