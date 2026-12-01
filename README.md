@@ -101,5 +101,5 @@ supabase functions deploy guest-track
 
 1. Deployment to live Vercel/Supabase instances is not claimed until you run the commands above against your own credentials.
 2. Social commerce helpers (Facebook Live companion, WhatsApp/Messenger chat-paste extractor) are manual/assisted workflows and do not scrape or integrate private Meta APIs.
-3. Delivery fees (৳0 pickup, ৳70 same district, ৳120 inter-district) are demo platform rates, not live Steadfast/Pathao/RedX courier tariffs.
+3. Delivery fees (৳0 pickup, ৳70 same district, ৳120 inter-district) are demo platform rates, not live Steadfast/Pathao/RedX courier tariffs...
 4. Payments (bKash/Nagad/COD) are manual verification ledgers with no live banking or MFS gateway settlement.
